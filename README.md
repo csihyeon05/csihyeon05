@@ -8,5 +8,6 @@ I aim to develop robust detection and mitigation methods for training data conta
 
 ### 📍 Location: Seoul, South Korea  
 ### 📧 Email: csihyeon9@gmail.com  
+### 👨‍🎓 M.S.: www.isrl.site
 
 <br>
